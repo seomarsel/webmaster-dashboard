@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T14:57",
+  "updated": "2026-11-29T14:56",
   "site": "igear-shop.ru",
   "sqi": 30,
   "queries": [],
@@ -18,31 +18,31 @@
     "lost_queries": [
       {
         "query": "igear",
-        "shows": 68.0,
-        "clicks": 47.0,
-        "ctr": 69.12,
-        "position": 1.1
+        "shows": 61.0,
+        "clicks": 42.0,
+        "ctr": 68.85,
+        "position": 1.2
       },
       {
         "query": "куртка рабочая ветровка тактическая утепленная",
-        "shows": 54.0,
+        "shows": 50.0,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 6.8
+        "position": 6.9
       },
       {
         "query": "ranger green",
-        "shows": 33.0,
+        "shows": 31.0,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 5.2
+        "position": 5.3
       },
       {
         "query": "igear официальный сайт",
-        "shows": 32.0,
-        "clicks": 21.0,
-        "ctr": 65.62,
-        "position": 1.4
+        "shows": 29.0,
+        "clicks": 19.0,
+        "ctr": 65.52,
+        "position": 1.5
       },
       {
         "query": "куртка apex",
@@ -53,17 +53,10 @@
       },
       {
         "query": "российские производители тактической одежды",
-        "shows": 12.0,
+        "shows": 11.0,
         "clicks": 0,
         "ctr": 0.0,
         "position": 5.2
-      },
-      {
-        "query": "igear одежда тактическая",
-        "shows": 11.0,
-        "clicks": 9.0,
-        "ctr": 81.82,
-        "position": 1.0
       },
       {
         "query": "тактические брюки ростов",
@@ -80,13 +73,6 @@
         "position": 6.8
       },
       {
-        "query": "брюки тактические",
-        "shows": 9.0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 7.4
-      },
-      {
         "query": "магазин военной одежды в уфе",
         "shows": 9.0,
         "clicks": 0,
@@ -94,18 +80,11 @@
         "position": 7.3
       },
       {
-        "query": "игил шоп",
+        "query": "igear одежда тактическая",
         "shows": 9.0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 3.9
-      },
-      {
-        "query": "apex куртка",
-        "shows": 9.0,
-        "clicks": 2.0,
-        "ctr": 22.22,
-        "position": 6.1
+        "clicks": 6.0,
+        "ctr": 66.67,
+        "position": 1.0
       },
       {
         "query": "ectegger",
@@ -120,6 +99,27 @@
         "clicks": 0,
         "ctr": 0.0,
         "position": 10.3
+      },
+      {
+        "query": "тактические брюки",
+        "shows": 8.0,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 8.5
+      },
+      {
+        "query": "ветровка igear мох",
+        "shows": 8.0,
+        "clicks": 1.0,
+        "ctr": 12.5,
+        "position": 2.1
+      },
+      {
+        "query": "игил шоп",
+        "shows": 8.0,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 4.0
       }
     ],
     "intents": {
@@ -141,11 +141,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-08-30",
-      "shows": 284.0,
-      "clicks": 23.0
-    },
     {
       "date": "2026-08-31",
       "shows": 211.0,
@@ -583,16 +578,21 @@
     },
     {
       "date": "2026-11-26",
-      "shows": 0,
-      "clicks": 0
+      "shows": 212.0,
+      "clicks": 28.0
     },
     {
       "date": "2026-11-27",
+      "shows": 215.0,
+      "clicks": 26.0
+    },
+    {
+      "date": "2026-11-28",
       "shows": 0,
       "clicks": 0
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "shows": 0,
       "clicks": 0
     }
@@ -757,16 +757,52 @@
   "health": {
     "problems": [
       {
-        "code": "DOCUMENTS_MISSING_DESCRIPTION",
-        "title": "Страницы без description",
+        "code": "DISALLOWED_IN_ROBOTS",
+        "title": "Страницы запрещены в robots.txt",
+        "severity": "FATAL",
+        "severity_ru": "Фатальная"
+      },
+      {
+        "code": "CONNECT_FAILED",
+        "title": "CONNECT_FAILED",
+        "severity": "FATAL",
+        "severity_ru": "Фатальная"
+      },
+      {
+        "code": "SLOW_AVG_RESPONSE_TIME",
+        "title": "Медленный ответ сервера",
+        "severity": "CRITICAL",
+        "severity_ru": "Критическая"
+      },
+      {
+        "code": "URL_ALERT_5XX",
+        "title": "URL_ALERT_5XX",
+        "severity": "CRITICAL",
+        "severity_ru": "Критическая"
+      },
+      {
+        "code": "DOCUMENTS_MISSING_TITLE",
+        "title": "Страницы без title",
         "severity": "POSSIBLE_PROBLEM",
         "severity_ru": "Возможная"
       },
       {
-        "code": "URL_ALERT_4XX",
-        "title": "URL_ALERT_4XX",
+        "code": "NOT_MOBILE_FRIENDLY",
+        "title": "Нет мобильной версии",
         "severity": "RECOMMENDATION",
         "severity_ru": "Рекомендация"
+      },
+      {
+        "code": "NO_ROBOTS_TXT",
+        "title": "Отсутствует robots.txt",
+        "severity": "POSSIBLE_PROBLEM",
+        "severity_ru": "Возможная"
+      },
+      {
+        "code": "DOCUMENTS_MISSING_DESCRIPTION",
+        "title": "Страницы без description",
+        "severity": "POSSIBLE_PROBLEM",
+        "severity_ru": "Возможная"
       },
       {
         "code": "DNS_ERROR",
@@ -781,40 +817,16 @@
         "severity_ru": "Возможная"
       },
       {
+        "code": "URL_ALERT_4XX",
+        "title": "URL_ALERT_4XX",
+        "severity": "RECOMMENDATION",
+        "severity_ru": "Рекомендация"
+      },
+      {
         "code": "DUPLICATE_CONTENT_ATTRS",
         "title": "DUPLICATE_CONTENT_ATTRS",
         "severity": "POSSIBLE_PROBLEM",
         "severity_ru": "Возможная"
-      },
-      {
-        "code": "DOCUMENTS_MISSING_TITLE",
-        "title": "Страницы без title",
-        "severity": "POSSIBLE_PROBLEM",
-        "severity_ru": "Возможная"
-      },
-      {
-        "code": "DISALLOWED_IN_ROBOTS",
-        "title": "Страницы запрещены в robots.txt",
-        "severity": "FATAL",
-        "severity_ru": "Фатальная"
-      },
-      {
-        "code": "URL_ALERT_5XX",
-        "title": "URL_ALERT_5XX",
-        "severity": "CRITICAL",
-        "severity_ru": "Критическая"
-      },
-      {
-        "code": "SLOW_AVG_RESPONSE_TIME",
-        "title": "Медленный ответ сервера",
-        "severity": "CRITICAL",
-        "severity_ru": "Критическая"
-      },
-      {
-        "code": "MAIN_PAGE_ERROR",
-        "title": "MAIN_PAGE_ERROR",
-        "severity": "FATAL",
-        "severity_ru": "Фатальная"
       },
       {
         "code": "INSIGNIFICANT_CGI_PARAMETER",
@@ -823,22 +835,10 @@
         "severity_ru": "Рекомендация"
       },
       {
-        "code": "NO_ROBOTS_TXT",
-        "title": "Отсутствует robots.txt",
-        "severity": "POSSIBLE_PROBLEM",
-        "severity_ru": "Возможная"
-      },
-      {
-        "code": "CONNECT_FAILED",
-        "title": "CONNECT_FAILED",
+        "code": "MAIN_PAGE_ERROR",
+        "title": "MAIN_PAGE_ERROR",
         "severity": "FATAL",
         "severity_ru": "Фатальная"
-      },
-      {
-        "code": "NOT_MOBILE_FRIENDLY",
-        "title": "Нет мобильной версии",
-        "severity": "RECOMMENDATION",
-        "severity_ru": "Рекомендация"
       }
     ],
     "counts": {
@@ -986,20 +986,12 @@
     "broken_links": []
   },
   "metrika": {
-    "visits": 1389,
-    "users": 979,
-    "pageviews": 6725,
-    "bounceRate": 24.7
+    "visits": 1396,
+    "users": 987,
+    "pageviews": 6660,
+    "bounceRate": 24.6
   },
   "metrika_history": [
-    {
-      "date": "2026-08-30",
-      "visits": 70,
-      "users": 61,
-      "pageviews": 280,
-      "bounceRate": 22.9,
-      "search_visits": 43
-    },
     {
       "date": "2026-08-31",
       "visits": 75,
@@ -1714,11 +1706,19 @@
     },
     {
       "date": "2026-11-28",
-      "visits": 64,
-      "users": 56,
-      "pageviews": 255,
-      "bounceRate": 34.4,
-      "search_visits": 30
+      "visits": 81,
+      "users": 70,
+      "pageviews": 367,
+      "bounceRate": 27.2,
+      "search_visits": 43
+    },
+    {
+      "date": "2026-11-29",
+      "visits": 54,
+      "users": 50,
+      "pageviews": 151,
+      "bounceRate": 38.9,
+      "search_visits": 26
     }
   ]
 }

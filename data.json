@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T18:09",
+  "updated": "2026-12-02T00:59",
   "site": "igear-shop.ru",
   "sqi": 30,
   "queries": [],
@@ -14,63 +14,42 @@
     "opportunities": [],
     "new_count": 0,
     "new_queries": [],
-    "lost_count": 451,
+    "lost_count": 359,
     "lost_queries": [
       {
         "query": "igear",
-        "shows": 52.0,
-        "clicks": 35.0,
-        "ctr": 67.31,
+        "shows": 42.0,
+        "clicks": 28.0,
+        "ctr": 66.67,
         "position": 1.2
       },
       {
         "query": "куртка рабочая ветровка тактическая утепленная",
-        "shows": 41.0,
+        "shows": 28.0,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 6.8
-      },
-      {
-        "query": "ranger green",
-        "shows": 23.0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 5.3
+        "position": 6.3
       },
       {
         "query": "igear официальный сайт",
-        "shows": 23.0,
-        "clicks": 15.0,
-        "ctr": 65.22,
-        "position": 1.6
+        "shows": 18.0,
+        "clicks": 11.0,
+        "ctr": 61.11,
+        "position": 1.7
       },
       {
-        "query": "куртка apex",
-        "shows": 15.0,
-        "clicks": 3.0,
-        "ctr": 20.0,
-        "position": 5.6
-      },
-      {
-        "query": "российские производители тактической одежды",
-        "shows": 10.0,
+        "query": "ranger green",
+        "shows": 17.0,
         "clicks": 0,
         "ctr": 0.0,
         "position": 5.2
       },
       {
-        "query": "тактические брюки ростов",
-        "shows": 9.0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 13.0
-      },
-      {
-        "query": "магазин военной одежды в уфе",
-        "shows": 9.0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 7.3
+        "query": "куртка apex",
+        "shows": 11.0,
+        "clicks": 2.0,
+        "ctr": 18.18,
+        "position": 5.5
       },
       {
         "query": "куртка апекс",
@@ -80,25 +59,11 @@
         "position": 7.0
       },
       {
-        "query": "ectegger",
-        "shows": 9.0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 4.7
-      },
-      {
-        "query": "тактические брюки",
+        "query": "тактические брюки ростов",
         "shows": 8.0,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 8.5
-      },
-      {
-        "query": "igear одежда тактическая",
-        "shows": 8.0,
-        "clicks": 5.0,
-        "ctr": 62.5,
-        "position": 1.0
+        "position": 12.9
       },
       {
         "query": "ветровка igear мох",
@@ -108,18 +73,53 @@
         "position": 2.1
       },
       {
-        "query": "игил шоп",
-        "shows": 8.0,
+        "query": "тактические брюки ростов на милгеар-пхантом ру",
+        "shows": 7.0,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 4.0
+        "position": 10.6
       },
       {
-        "query": "igear магазин",
-        "shows": 8.0,
-        "clicks": 2.0,
-        "ctr": 25.0,
-        "position": 1.8
+        "query": "apex одежда",
+        "shows": 7.0,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 11.6
+      },
+      {
+        "query": "apex куртка",
+        "shows": 7.0,
+        "clicks": 1.0,
+        "ctr": 14.29,
+        "position": 6.9
+      },
+      {
+        "query": "армейский магазин уфа",
+        "shows": 6.0,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 9.5
+      },
+      {
+        "query": "igear одежда тактическая",
+        "shows": 6.0,
+        "clicks": 4.0,
+        "ctr": 66.67,
+        "position": 1.0
+      },
+      {
+        "query": "ranger gear",
+        "shows": 6.0,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 6.3
+      },
+      {
+        "query": "игил шоп",
+        "shows": 6.0,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 4.3
       }
     ],
     "intents": {
@@ -141,16 +141,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-09-01",
-      "shows": 191.0,
-      "clicks": 32.0
-    },
-    {
-      "date": "2026-09-02",
-      "shows": 250.0,
-      "clicks": 37.0
-    },
     {
       "date": "2026-09-03",
       "shows": 241.0,
@@ -588,20 +578,26 @@
     },
     {
       "date": "2026-11-29",
-      "shows": 0,
-      "clicks": 0
+      "shows": 255.0,
+      "clicks": 23.0
     },
     {
       "date": "2026-11-30",
       "shows": 0,
       "clicks": 0
+    },
+    {
+      "date": "2026-12-01",
+      "shows": 0,
+      "clicks": 0
+    },
+    {
+      "date": "2026-12-02",
+      "shows": 0,
+      "clicks": 0
     }
   ],
   "pages_in_search": [
-    {
-      "date": "2026-09-02",
-      "value": 127
-    },
     {
       "date": "2026-09-06",
       "value": 128
@@ -672,10 +668,6 @@
     }
   ],
   "pages_excluded": [
-    {
-      "date": "2026-09-02",
-      "value": 0
-    },
     {
       "date": "2026-09-06",
       "value": 0
@@ -978,28 +970,12 @@
     "broken_links": []
   },
   "metrika": {
-    "visits": 1396,
-    "users": 988,
-    "pageviews": 6704,
-    "bounceRate": 24.4
+    "visits": 1346,
+    "users": 963,
+    "pageviews": 6382,
+    "bounceRate": 25.1
   },
   "metrika_history": [
-    {
-      "date": "2026-09-01",
-      "visits": 93,
-      "users": 81,
-      "pageviews": 657,
-      "bounceRate": 15.1,
-      "search_visits": 54
-    },
-    {
-      "date": "2026-09-02",
-      "visits": 88,
-      "users": 73,
-      "pageviews": 593,
-      "bounceRate": 21.6,
-      "search_visits": 44
-    },
     {
       "date": "2026-09-03",
       "visits": 67,
@@ -1702,15 +1678,31 @@
       "users": 62,
       "pageviews": 226,
       "bounceRate": 34.3,
-      "search_visits": 34
+      "search_visits": 31
     },
     {
       "date": "2026-11-30",
-      "visits": 71,
-      "users": 64,
-      "pageviews": 288,
-      "bounceRate": 26.8,
+      "visits": 75,
+      "users": 68,
+      "pageviews": 294,
+      "bounceRate": 26.7,
       "search_visits": 34
+    },
+    {
+      "date": "2026-12-01",
+      "visits": 75,
+      "users": 67,
+      "pageviews": 272,
+      "bounceRate": 38.7,
+      "search_visits": 36
+    },
+    {
+      "date": "2026-12-02",
+      "visits": 19,
+      "users": 16,
+      "pageviews": 86,
+      "bounceRate": 31.6,
+      "search_visits": 12
     }
   ]
 }

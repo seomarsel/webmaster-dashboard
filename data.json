@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:13",
+  "updated": "2026-12-05T15:05",
   "site": "igear-shop.ru",
   "sqi": 30,
   "queries": [],
@@ -14,35 +14,28 @@
     "opportunities": [],
     "new_count": 0,
     "new_queries": [],
-    "lost_count": 233,
+    "lost_count": 162,
     "lost_queries": [
       {
         "query": "igear",
-        "shows": 30.0,
-        "clicks": 19.0,
-        "ctr": 63.33,
-        "position": 1.3
+        "shows": 18.0,
+        "clicks": 11.0,
+        "ctr": 61.11,
+        "position": 1.4
       },
       {
         "query": "куртка рабочая ветровка тактическая утепленная",
-        "shows": 15.0,
+        "shows": 12.0,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 6.5
+        "position": 6.7
       },
       {
         "query": "ranger green",
-        "shows": 13.0,
+        "shows": 11.0,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 5.4
-      },
-      {
-        "query": "igear официальный сайт",
-        "shows": 10.0,
-        "clicks": 7.0,
-        "ctr": 70.0,
-        "position": 1.6
+        "position": 5.1
       },
       {
         "query": "тактические брюки ростов",
@@ -50,6 +43,13 @@
         "clicks": 0,
         "ctr": 0.0,
         "position": 12.9
+      },
+      {
+        "query": "igear официальный сайт",
+        "shows": 8.0,
+        "clicks": 6.0,
+        "ctr": 75.0,
+        "position": 1.6
       },
       {
         "query": "тактические брюки ростов на милгеар-пхантом ру",
@@ -73,39 +73,11 @@
         "position": 1.5
       },
       {
-        "query": "apex куртка",
-        "shows": 6.0,
-        "clicks": 1.0,
-        "ctr": 16.67,
-        "position": 6.3
-      },
-      {
-        "query": "куртка апекс",
-        "shows": 6.0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 7.3
-      },
-      {
-        "query": "куртка apex",
-        "shows": 5.0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 6.0
-      },
-      {
         "query": "игеар урал форменная одежда купить валдбериз",
         "shows": 5.0,
         "clicks": 0,
         "ctr": 0.0,
         "position": 3.4
-      },
-      {
-        "query": "apex одежда",
-        "shows": 5.0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 11.2
       },
       {
         "query": "тактическая одежда уфа",
@@ -115,11 +87,39 @@
         "position": 1.0
       },
       {
-        "query": "aigear",
-        "shows": 5.0,
-        "clicks": 4.0,
-        "ctr": 80.0,
+        "query": "куртка apex",
+        "shows": 4.0,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 5.2
+      },
+      {
+        "query": "ветровка igear мох",
+        "shows": 4.0,
+        "clicks": 1.0,
+        "ctr": 25.0,
         "position": 1.8
+      },
+      {
+        "query": "российский производитель туристической одежды",
+        "shows": 4.0,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 11.5
+      },
+      {
+        "query": "aigear",
+        "shows": 4.0,
+        "clicks": 4.0,
+        "ctr": 100.0,
+        "position": 1.2
+      },
+      {
+        "query": "брюки атакс фг",
+        "shows": 3.0,
+        "clicks": 1.0,
+        "ctr": 33.33,
+        "position": 11.0
       }
     ],
     "intents": {
@@ -141,11 +141,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-09-05",
-      "shows": 258.0,
-      "clicks": 38.0
-    },
     {
       "date": "2026-09-06",
       "shows": 273.0,
@@ -583,16 +578,21 @@
     },
     {
       "date": "2026-12-02",
-      "shows": 0,
-      "clicks": 0
+      "shows": 299.0,
+      "clicks": 28.0
     },
     {
       "date": "2026-12-03",
+      "shows": 213.0,
+      "clicks": 22.0
+    },
+    {
+      "date": "2026-12-04",
       "shows": 0,
       "clicks": 0
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "shows": 0,
       "clicks": 0
     }
@@ -985,20 +985,12 @@
     "broken_links": []
   },
   "metrika": {
-    "visits": 1493,
-    "users": 1047,
-    "pageviews": 7071,
+    "visits": 1559,
+    "users": 1093,
+    "pageviews": 7373,
     "bounceRate": 25.3
   },
   "metrika_history": [
-    {
-      "date": "2026-09-05",
-      "visits": 66,
-      "users": 58,
-      "pageviews": 347,
-      "bounceRate": 28.8,
-      "search_visits": 44
-    },
     {
       "date": "2026-09-06",
       "visits": 74,
@@ -1713,11 +1705,19 @@
     },
     {
       "date": "2026-12-04",
-      "visits": 64,
-      "users": 56,
-      "pageviews": 255,
-      "bounceRate": 31.2,
-      "search_visits": 32
+      "visits": 86,
+      "users": 73,
+      "pageviews": 381,
+      "bounceRate": 26.7,
+      "search_visits": 47
+    },
+    {
+      "date": "2026-12-05",
+      "visits": 44,
+      "users": 42,
+      "pageviews": 176,
+      "bounceRate": 34.1,
+      "search_visits": 21
     }
   ]
 }
